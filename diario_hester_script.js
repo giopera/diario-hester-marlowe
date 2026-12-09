@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const SUPABASE_URL = 'https://wcuqanxanyybnamsbodw.supabase.co/rest/v1/';
+  const SUPABASE_URL = 'https://wcuqanxanyybnamsbodw.supabase.co';
   const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_GfTMZNV1GJ5Ey7pwLl_Y4Q_r4l8qpgI';
   const STORAGE_BUCKET = 'diary-photos';
   const LEGACY_DB_NAME = 'hester-marlowe-diario';

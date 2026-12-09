@@ -1,6 +1,10 @@
 :root{
   --night:#171713;--night-soft:#24231d;--leather:#3b201c;--leather-dark:#241411;--leather-light:#694237;
-  --paper:#f0e4c9;--paper-light:#f8efd9;--paper-deep:#d9c6a2;--ink:#382b21;--ink-soft:#76634e;
+  --paper: #dfd5c0;
+--paper-light: #e8e0ce;
+--paper-deep: #c4b69c;
+--ink: #2e2518;
+--ink-soft: #6e5d44;
   --gold:#bd9a60;--gold-light:#e0c58f;--wine:#6a3434;--line:rgba(105,76,45,.26);
   --serif:Georgia,'Palatino Linotype','Book Antiqua',serif;--sans:'Trebuchet MS',Arial,sans-serif;
 }
@@ -330,8 +334,8 @@ button:disabled{
   position: relative;
   padding: 15px;
   border-radius: 13px;
-  background: linear-gradient(135deg, #79503c 0%, #3c201b 14%, #251512 50%, #57352b 100%);
-  border: 1px solid rgba(207, 163, 105, .65);
+  background: linear-gradient(135deg, #b89038 0%, #6b4e16 14%, #3d2b0a 50%, #8c6823 100%);
+  border: 1px solid rgba(224, 184, 92, 0.65);
   box-shadow: 0 24px 55px rgba(0, 0, 0, .56), inset 0 0 0 2px rgba(226, 190, 133, .13), inset 0 0 22px rgba(0, 0, 0, .55);
 }
 
@@ -339,7 +343,7 @@ button:disabled{
   content: "";
   position: absolute;
   inset: 6px;
-  border: 1px solid rgba(211, 171, 111, .35);
+  border: 1px solid rgba(196, 162, 82, 0.35);
   border-radius: 8px;
   pointer-events: none;
 }
